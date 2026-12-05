@@ -186,17 +186,17 @@ I'm passionate about delivering solutions that not only meet technical requireme
 ![Bonus](https://github.com/cfatrane/cfatrane/assets/17748314/7208a77b-30bd-497e-8fcb-464f2240028a)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C909%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C911%20hrs%201%20min-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-389%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-391%20hrs%2024%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-160.17%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-128.97%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 323.8 kB Used in GitHub's Storage 
+> 📦 324.7 kB Used in GitHub's Storage 
  > 
-> 🏆 1,648 Contributions in the Year 2026
+> 🏆 1,894 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -207,21 +207,21 @@ I'm passionate about delivering solutions that not only meet technical requireme
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                36946 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
-🌆 Daytime                73364 commits       █████████░░░░░░░░░░░░░░░░   35.00 % 
-🌃 Evening                79761 commits       ██████████░░░░░░░░░░░░░░░   38.05 % 
-🌙 Night                  19548 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.33 % 
+🌞 Morning                29567 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
+🌆 Daytime                59034 commits       █████████░░░░░░░░░░░░░░░░   35.28 % 
+🌃 Evening                63376 commits       █████████░░░░░░░░░░░░░░░░   37.88 % 
+🌙 Night                  15331 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   25636 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
-Tuesday                  30948 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-Wednesday                38680 commits       █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
-Thursday                 40633 commits       █████░░░░░░░░░░░░░░░░░░░░   19.38 % 
-Friday                   22005 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.50 % 
-Saturday                 23177 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.06 % 
-Sunday                   28540 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
+Monday                   20618 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
+Tuesday                  24663 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
+Wednesday                30432 commits       █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
+Thursday                 32145 commits       █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
+Friday                   17874 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.68 % 
+Saturday                 18695 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.17 % 
+Sunday                   22881 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
 ```
 
 
@@ -231,42 +231,42 @@ Sunday                   28540 commits       ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-TypeScript               13 hrs 2 mins       ███████████░░░░░░░░░░░░░░   43.11 % 
-Other                    9 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   32.70 % 
-Markdown                 4 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
-Text                     1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
-MDX                      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
+TypeScript               10 hrs 29 mins      ██████████░░░░░░░░░░░░░░░   38.31 % 
+Other                    10 hrs 26 mins      ██████████░░░░░░░░░░░░░░░   38.13 % 
+Markdown                 3 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
+Text                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
+MDX                      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
 
 🔥 Editors: 
-Claude Code              13 hrs 32 mins      ███████████░░░░░░░░░░░░░░   44.79 % 
-VS Code                  10 hrs 16 mins      ████████░░░░░░░░░░░░░░░░░   33.94 % 
-Codex Vscode             6 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   21.27 % 
+VS Code                  11 hrs 3 mins       ██████████░░░░░░░░░░░░░░░   40.38 % 
+Claude Code              10 hrs 2 mins       █████████░░░░░░░░░░░░░░░░   36.69 % 
+Codex Vscode             6 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   22.92 % 
 
 💻 Operating System: 
-Mac                      30 hrs 15 mins      █████████████████████████   100.00 % 
+Mac                      27 hrs 23 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 30 hrs 9 mins (99.67%)
+⏱ AI Coding Time: 27 hrs 17 mins (99.67%)
 
-✍️ 11,581 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 9,602 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 19,860,508 Input Tokens, 3,293,228 Output Tokens
+🔤 19,138,640 Input Tokens, 3,006,663 Output Tokens
 
-💵 $269.03 Estimated AI Cost This Week
+💵 $251.20 Estimated AI Cost This Week
 
-🧠 96 AI Sessions, 285 AI Prompts
+🧠 93 AI Sessions, 270 AI Prompts
 
-Opus                     9,348 lines         █████████████████░░░░░░░░   69.58 % 
-Sonnet                   2,251 lines         ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
-GPT                      1,836 lines         ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
+Opus                     7,374 lines         ████████████████░░░░░░░░░   64.34 % 
+Sonnet                   2,251 lines         █████░░░░░░░░░░░░░░░░░░░░   19.64 % 
+GPT                      1,836 lines         ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,084 characters per prompt
+📚 Verbose Prompter — average 3,066 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -284,5 +284,5 @@ Python                   2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 00:42:16 UTC
+ Last Updated on 05/12/2026 00:30:10 UTC
 <!--END_SECTION:waka-->
