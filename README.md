@@ -196,7 +196,7 @@ I'm passionate about delivering solutions that not only meet technical requireme
 
 > 📦 324.7 kB Used in GitHub's Storage 
  > 
-> 🏆 1,894 Contributions in the Year 2026
+> 🏆 1,897 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -210,7 +210,7 @@ I'm passionate about delivering solutions that not only meet technical requireme
 🌞 Morning                29567 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
 🌆 Daytime                59034 commits       █████████░░░░░░░░░░░░░░░░   35.28 % 
 🌃 Evening                63376 commits       █████████░░░░░░░░░░░░░░░░   37.88 % 
-🌙 Night                  15331 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
+🌙 Night                  15334 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
@@ -220,7 +220,7 @@ Tuesday                  24663 commits       ████░░░░░░░�
 Wednesday                30432 commits       █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
 Thursday                 32145 commits       █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
 Friday                   17874 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.68 % 
-Saturday                 18695 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.17 % 
+Saturday                 18698 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
 Sunday                   22881 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
 ```
 
@@ -231,42 +231,42 @@ Sunday                   22881 commits       ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-TypeScript               10 hrs 29 mins      ██████████░░░░░░░░░░░░░░░   38.31 % 
-Other                    10 hrs 26 mins      ██████████░░░░░░░░░░░░░░░   38.13 % 
-Markdown                 3 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
-Text                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
-MDX                      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Other                    10 hrs 22 mins      ██████████░░░░░░░░░░░░░░░   40.37 % 
+TypeScript               9 hrs 20 mins       █████████░░░░░░░░░░░░░░░░   36.31 % 
+Markdown                 3 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+Text                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
+MDX                      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 3 mins       ██████████░░░░░░░░░░░░░░░   40.38 % 
-Claude Code              10 hrs 2 mins       █████████░░░░░░░░░░░░░░░░   36.69 % 
-Codex Vscode             6 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   22.92 % 
+VS Code                  10 hrs 59 mins      ███████████░░░░░░░░░░░░░░   42.76 % 
+Claude Code              9 hrs 28 mins       █████████░░░░░░░░░░░░░░░░   36.87 % 
+Codex Vscode             5 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
 
 💻 Operating System: 
-Mac                      27 hrs 23 mins      █████████████████████████   100.00 % 
+Mac                      25 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 27 hrs 17 mins (99.67%)
+⏱ AI Coding Time: 25 hrs 40 mins (99.87%)
 
-✍️ 9,602 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 9,457 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 19,138,640 Input Tokens, 3,006,663 Output Tokens
+🔤 18,299,887 Input Tokens, 2,900,669 Output Tokens
 
-💵 $251.20 Estimated AI Cost This Week
+💵 $239.37 Estimated AI Cost This Week
 
-🧠 93 AI Sessions, 270 AI Prompts
+🧠 89 AI Sessions, 250 AI Prompts
 
-Opus                     7,374 lines         ████████████████░░░░░░░░░   64.34 % 
-Sonnet                   2,251 lines         █████░░░░░░░░░░░░░░░░░░░░   19.64 % 
-GPT                      1,836 lines         ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
+Opus                     7,229 lines         ████████████████░░░░░░░░░   63.88 % 
+Sonnet                   2,251 lines         █████░░░░░░░░░░░░░░░░░░░░   19.89 % 
+GPT                      1,836 lines         ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,066 characters per prompt
+📚 Verbose Prompter — average 3,141 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -284,5 +284,5 @@ Python                   2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 00:30:10 UTC
+ Last Updated on 06/12/2026 00:32:19 UTC
 <!--END_SECTION:waka-->
