@@ -196,7 +196,7 @@ I'm passionate about delivering solutions that not only meet technical requireme
 
 > 📦 325.3 kB Used in GitHub's Storage 
  > 
-> 🏆 1,926 Contributions in the Year 2026
+> 🏆 1,929 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -210,7 +210,7 @@ I'm passionate about delivering solutions that not only meet technical requireme
 🌞 Morning                28946 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
 🌆 Daytime                57860 commits       █████████░░░░░░░░░░░░░░░░   35.32 % 
 🌃 Evening                62013 commits       █████████░░░░░░░░░░░░░░░░   37.86 % 
-🌙 Night                  14989 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
+🌙 Night                  14992 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
@@ -219,7 +219,7 @@ Monday                   20210 commits       ███░░░░░░░░�
 Tuesday                  24138 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
 Wednesday                29741 commits       █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
 Thursday                 31437 commits       █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
-Friday                   17521 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
+Friday                   17524 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
 Saturday                 18346 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
 Sunday                   22415 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
 ```
@@ -231,39 +231,39 @@ Sunday                   22415 commits       ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Other                    10 hrs 16 mins      █████████████░░░░░░░░░░░░   53.95 % 
-TypeScript               5 hrs               ███████░░░░░░░░░░░░░░░░░░   26.28 % 
-Markdown                 2 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
-Python                   37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
-YAML                     18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
+Other                    8 hrs 22 mins       ██████████████░░░░░░░░░░░   56.51 % 
+TypeScript               3 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   25.81 % 
+Markdown                 1 hr 31 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+Python                   37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
+YAML                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 16 mins      ████████████████░░░░░░░░░   64.39 % 
-Claude Code              6 hrs 47 mins       █████████░░░░░░░░░░░░░░░░   35.61 % 
+VS Code                  9 hrs 51 mins       █████████████████░░░░░░░░   66.47 % 
+Claude Code              4 hrs 58 mins       ████████░░░░░░░░░░░░░░░░░   33.53 % 
 
 💻 Operating System: 
-Mac                      19 hrs 3 mins       █████████████████████████   100.00 % 
+Mac                      14 hrs 49 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 3 mins (100.0%)
+⏱ AI Coding Time: 14 hrs 49 mins (100.0%)
 
-✍️ 1,646 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,291 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 13,033,429 Input Tokens, 1,660,552 Output Tokens
+🔤 9,683,493 Input Tokens, 1,301,715 Output Tokens
 
-💵 $165.64 Estimated AI Cost This Week
+💵 $127.78 Estimated AI Cost This Week
 
-🧠 50 AI Sessions, 142 AI Prompts
+🧠 35 AI Sessions, 99 AI Prompts
 
-Opus                     1,926 lines         ████████████████████████░   96.16 % 
-GPT                      77 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+Opus                     1,477 lines         ████████████████████████░   95.05 % 
+GPT                      77 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,183 characters per prompt
+📚 Verbose Prompter — average 3,185 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -281,5 +281,5 @@ Python                   2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 00:30:55 UTC
+ Last Updated on 12/12/2026 00:29:11 UTC
 <!--END_SECTION:waka-->
