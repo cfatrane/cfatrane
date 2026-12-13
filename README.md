@@ -194,9 +194,9 @@ I'm passionate about delivering solutions that not only meet technical requireme
 
 **🐱 My GitHub Data** 
 
-> 📦 325.3 kB Used in GitHub's Storage 
+> 📦 325.4 kB Used in GitHub's Storage 
  > 
-> 🏆 1,929 Contributions in the Year 2026
+> 🏆 1,932 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -210,7 +210,7 @@ I'm passionate about delivering solutions that not only meet technical requireme
 🌞 Morning                28946 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
 🌆 Daytime                57860 commits       █████████░░░░░░░░░░░░░░░░   35.32 % 
 🌃 Evening                62013 commits       █████████░░░░░░░░░░░░░░░░   37.86 % 
-🌙 Night                  14992 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
+🌙 Night                  14995 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
@@ -220,7 +220,7 @@ Tuesday                  24138 commits       ████░░░░░░░�
 Wednesday                29741 commits       █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
 Thursday                 31437 commits       █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
 Friday                   17524 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
-Saturday                 18346 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Saturday                 18349 commits       ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
 Sunday                   22415 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
 ```
 
@@ -231,39 +231,39 @@ Sunday                   22415 commits       ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Other                    8 hrs 22 mins       ██████████████░░░░░░░░░░░   56.51 % 
-TypeScript               3 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   25.81 % 
-Markdown                 1 hr 31 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
-Python                   37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
-YAML                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+TypeScript               2 hrs 56 mins       █████████░░░░░░░░░░░░░░░░   35.66 % 
+Other                    2 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   32.63 % 
+Markdown                 1 hr 31 mins        █████░░░░░░░░░░░░░░░░░░░░   18.54 % 
+Python                   37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
+YAML                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 51 mins       █████████████████░░░░░░░░   66.47 % 
-Claude Code              4 hrs 58 mins       ████████░░░░░░░░░░░░░░░░░   33.53 % 
+Claude Code              4 hrs 58 mins       ███████████████░░░░░░░░░░   60.11 % 
+VS Code                  3 hrs 17 mins       ██████████░░░░░░░░░░░░░░░   39.89 % 
 
 💻 Operating System: 
-Mac                      14 hrs 49 mins      █████████████████████████   100.00 % 
+Mac                      8 hrs 16 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 49 mins (100.0%)
+⏱ AI Coding Time: 8 hrs 16 mins (100.0%)
 
 ✍️ 1,291 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 9,683,493 Input Tokens, 1,301,715 Output Tokens
+🔤 4,442,994 Input Tokens, 812,328 Output Tokens
 
-💵 $127.78 Estimated AI Cost This Week
+💵 $74.51 Estimated AI Cost This Week
 
-🧠 35 AI Sessions, 99 AI Prompts
+🧠 30 AI Sessions, 94 AI Prompts
 
 Opus                     1,477 lines         ████████████████████████░   95.05 % 
 GPT                      77 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,185 characters per prompt
+📚 Verbose Prompter — average 3,016 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -281,5 +281,5 @@ Python                   2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 00:29:11 UTC
+ Last Updated on 13/12/2026 00:34:07 UTC
 <!--END_SECTION:waka-->
