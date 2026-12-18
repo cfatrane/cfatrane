@@ -196,7 +196,7 @@ I'm passionate about delivering solutions that not only meet technical requireme
 
 > 📦 325.4 kB Used in GitHub's Storage 
  > 
-> 🏆 1,945 Contributions in the Year 2026
+> 🏆 1,948 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -210,7 +210,7 @@ I'm passionate about delivering solutions that not only meet technical requireme
 🌞 Morning                8707 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
 🌆 Daytime                18189 commits       █████████░░░░░░░░░░░░░░░░   37.16 % 
 🌃 Evening                17627 commits       █████████░░░░░░░░░░░░░░░░   36.01 % 
-🌙 Night                  4422 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.03 % 
+🌙 Night                  4425 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
@@ -218,7 +218,7 @@ I'm passionate about delivering solutions that not only meet technical requireme
 Monday                   6372 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.02 % 
 Tuesday                  7283 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
 Wednesday                8106 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
-Thursday                 8747 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.87 % 
+Thursday                 8750 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
 Friday                   5721 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
 Saturday                 5933 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
 Sunday                   6783 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
@@ -231,40 +231,19 @@ Sunday                   6783 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-TypeScript               57 mins             ███████████░░░░░░░░░░░░░░   42.49 % 
-Markdown                 52 mins             ██████████░░░░░░░░░░░░░░░   38.61 % 
-Other                    15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
-Python                   9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              1 hr 32 mins        █████████████████░░░░░░░░   68.45 % 
-VS Code                  42 mins             ████████░░░░░░░░░░░░░░░░░   31.55 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      2 hrs 15 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 15 mins (100.0%)
-
-✍️ 247 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 917,710 Input Tokens, 229,707 Output Tokens
-
-💵 $18.38 Estimated AI Cost This Week
-
-🧠 8 AI Sessions, 34 AI Prompts
-
-Opus                     254 lines           █████████████████████████   100.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,679 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -280,5 +259,5 @@ Python                   2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 00:19:08 UTC
+ Last Updated on 18/12/2026 00:19:00 UTC
 <!--END_SECTION:waka-->
